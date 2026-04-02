@@ -3,8 +3,8 @@
 ;; Copyright (C) 2026 Cao Tan Duc
 
 ;; Author: Cao Tan Duc <ductancao.work@gmail.com>
-;; Version: 1.1.0
-;; Package-Version: 1.1.0
+;; Version: 1.1.1
+;; Package-Version: 1.1.1
 ;; Package-Requires: ((emacs "27.1"))
 ;; Keywords: faces, theme
 ;; URL: https://github.com/caotanduc/github-dark-colorblind-theme
@@ -183,5 +183,6 @@
   (add-to-list 'custom-theme-load-path
                (file-name-as-directory (file-name-directory load-file-name))))
 
+(provide 'github-dark-colorblind-theme)
 (provide-theme 'github-dark-colorblind)
 ;;; github-dark-colorblind-theme.el ends here
